@@ -1,0 +1,50 @@
+
+# Large Spider database files
+spider/database/**/*.sqlite
+spider/test_database/**/*.sqlite
+spider/database/soccer_1/schema.sql
+spider/database/baseball_1/schema.sql
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Model files (large files)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Build files
+build/
+dist/
+*.egg-info/
